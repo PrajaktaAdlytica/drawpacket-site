@@ -5,7 +5,7 @@ const groups = [
  ['Offerings', [['All five modules','/offerings'], ...moduleDetails.map((m,i)=>[m.name,'/offerings/'+modulePaths[i]])]],
  ['The workflow', [['Why draws return','/why-draws-return'],['How it works','/how-it-works'],['Use cases','/use-cases'],['Workflow fit','/workflow-fit'],['Controls & limits','/controls'],['Synthetic workspace','/demo']]],
  ['Start a conversation', [['Pilot & test pricing','/pilot'],['Validation plan','/validation'],['Discuss a pilot','/request-pilot'],['Guided conversation','/request-demo'],['Demo access','/sign-in'],['Contact & access help','/contact']]],
- ['Reference & company', [['Resources','/resources'],['Waiver reading guide','/resources/conditional-and-unconditional'],['Draw evidence checklist','/resources/draw-evidence-checklist'],['About DrawPacket','/about'],['Team','/about#team'],['Accessibility','/accessibility'],['Privacy','/legal/privacy'],['Terms of preview','/legal/terms']]],
+ ['Reference & company', [['Resources','/resources'],['Waiver reading guide','/resources/conditional-and-unconditional'],['Draw evidence checklist','/resources/draw-evidence-checklist'],['About DrawPacket','/about'],['Team','/team'],['Accessibility','/accessibility'],['Privacy','/legal/privacy'],['Terms of preview','/legal/terms']]],
 ];
 export function SiteNav(){
  const [open,setOpen]=useState(false);

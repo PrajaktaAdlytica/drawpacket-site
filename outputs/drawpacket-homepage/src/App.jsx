@@ -1,3 +1,4 @@
+import { Team } from "./pages/Team";
 import { useEffect, useRef, useState } from "react";
 import { chapters, offers, sources, faqs } from "./data";
 import {
@@ -1235,6 +1236,7 @@ export default function App() {
             </div>
           </div>
         </section>
+        <Team showPageLink />
       </main>
       <SiteFooter reduced={reduced} onMotion={() => setReduced(v => !v)} />
       {modal && (
